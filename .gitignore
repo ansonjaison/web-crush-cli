@@ -1,0 +1,6 @@
+node_modules/
+dist/
+public/
+.env
+.DS_Store
+web-crush.config.json
